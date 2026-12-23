@@ -20,8 +20,8 @@
   },
   "devDependencies": {
     "@types/jest": "^30.0.0",
-    "@types/lodash": "^4.17.27",
-    "@types/node": "^24.19.4",
+    "@types/lodash": "^4.17.28",
+    "@types/node": "^24.19.5",
     "jest": "^30.4.2",
     "ts-jest": "^29.4.15",
     "ts-node": "^10.9.2",
