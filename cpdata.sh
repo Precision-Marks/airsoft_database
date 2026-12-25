@@ -47,6 +47,7 @@ REALM_COMMITID="$REPO_ROOT/db/realm/catalog_data.realm.commitid"
 SQLITE_DB="$REPO_ROOT/db/sqlite/catalog_data.db"
 SQLITE_COMMITID="$REPO_ROOT/db/sqlite/catalog_data.db.commitid"
 
+#ANDROID_FILES=("$SQLITE_DB" "$SQLITE_COMMITID")
 ANDROID_FILES=("$REALM_DB" "$REALM_COMMITID" "$SQLITE_DB" "$SQLITE_COMMITID")
 IOS_FILES=("$SQLITE_DB" "$SQLITE_COMMITID")
 
